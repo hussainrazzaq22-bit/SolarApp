@@ -39,6 +39,6 @@
     "@babel/preset-typescript": "^7.28.5",
     "@types/react": "~19.1.0",
     "babel-preset-expo": "~54.0.0",
-    "typescript": "~5.9.2"
+    "typescript": "~6.0.3"
   }
 }
